@@ -1,0 +1,289 @@
+knowyourvote/
+│
+├── index.html
+├── candidates.html
+├── candidate-jordan.html
+├── candidate-maria.html
+├── candidate-andre.html
+├── signup.html
+├── style.css
+└── script.js
+1. index.html
+html
+Copy code
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KnowYourVote | Connecting Voters and Candidates</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>KnowYourVote</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="candidates.html">Candidates</a>
+    <a href="signup.html">Candidate Signup</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Connecting Local Voters with Local Voices</h2>
+  <p>KnowYourVote helps you learn about local candidates and their platforms so you can make informed choices in your community.</p>
+  <a href="candidates.html" class="cta">Meet the Candidates</a>
+</section>
+
+<section class="about">
+  <h3>How It Works</h3>
+  <ol>
+    <li>Voters explore candidates in their city or county.</li>
+    <li>Candidates verify their identity and share their priorities.</li>
+    <li>Communities stay informed — together.</li>
+  </ol>
+</section>
+
+<footer>
+  <p>&copy; 2025 KnowYourVote. Nonpartisan civic information platform.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
+2. candidates.html
+html
+Copy code
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KnowYourVote | Candidates</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>KnowYourVote</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="candidates.html" class="active">Candidates</a>
+    <a href="signup.html">Candidate Signup</a>
+  </nav>
+</header>
+
+<main>
+  <h2>Meet the Candidates</h2>
+  <div class="candidate-grid">
+    <div class="candidate-card">
+      <img src="https://via.placeholder.com/200x200.png?text=Jordan+Lee" alt="Jordan Lee">
+      <h3>Jordan Lee</h3>
+      <p>Running for City Council, District 3</p>
+      <a href="candidate-jordan.html" class="btn">View Profile</a>
+    </div>
+
+    <div class="candidate-card">
+      <img src="https://via.placeholder.com/200x200.png?text=Maria+Thompson" alt="Maria Thompson">
+      <h3>Maria Thompson</h3>
+      <p>Running for County Commissioner, District 2</p>
+      <a href="candidate-maria.html" class="btn">View Profile</a>
+    </div>
+
+    <div class="candidate-card">
+      <img src="https://via.placeholder.com/200x200.png?text=Andre+Patel" alt="Andre Patel">
+      <h3>Andre Patel</h3>
+      <p>Running for School Board, At-Large</p>
+      <a href="candidate-andre.html" class="btn">View Profile</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p>&copy; 2025 KnowYourVote</p>
+</footer>
+</body>
+</html>
+3. Candidate pages
+(repeat pattern; only Jordan shown fully)
+
+candidate-jordan.html
+html
+Copy code
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jordan Lee | KnowYourVote</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>KnowYourVote</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="candidates.html">Candidates</a>
+    <a href="signup.html">Candidate Signup</a>
+  </nav>
+</header>
+
+<main class="profile">
+  <img src="https://via.placeholder.com/300x300.png?text=Jordan+Lee" alt="Jordan Lee">
+  <h2>Jordan Lee</h2>
+  <h4>Candidate for City Council, District 3</h4>
+  <p><strong>Platform Highlights:</strong></p>
+  <ul>
+    <li>Expand affordable housing opportunities</li>
+    <li>Support local small businesses</li>
+    <li>Invest in green infrastructure and sustainability</li>
+  </ul>
+  <p><strong>Contact:</strong> jordan.lee@example.com</p>
+</main>
+
+<footer><p>&copy; 2025 KnowYourVote</p></footer>
+</body>
+</html>
+(create candidate-maria.html and candidate-andre.html the same way, updating names and platforms.)
+
+4. signup.html
+html
+Copy code
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Candidate Signup | KnowYourVote</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>KnowYourVote</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="candidates.html">Candidates</a>
+    <a href="signup.html" class="active">Candidate Signup</a>
+  </nav>
+</header>
+
+<main class="form-page">
+  <h2>Candidate Signup</h2>
+  <p>Submit your information to join KnowYourVote. (Demo only)</p>
+  <form>
+    <label>Full Name <input type="text" required></label>
+    <label>Email <input type="email" required></label>
+    <label>Office Sought <input type="text"></label>
+    <label>Short Bio <textarea rows="4"></textarea></label>
+    <button type="submit" disabled>Submit (Demo Only)</button>
+  </form>
+</main>
+
+<footer><p>&copy; 2025 KnowYourVote</p></footer>
+</body>
+</html>
+5. style.css
+css
+Copy code
+body {
+  margin: 0;
+  font-family: "Inter", Arial, sans-serif;
+  color: #222;
+  background-color: #f9fafb;
+}
+
+header {
+  background: linear-gradient(90deg, #0084b4, #00b489);
+  color: #fff;
+  padding: 1em 2em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+header h1 { margin: 0; }
+
+nav a {
+  color: #fff;
+  margin: 0 1em;
+  text-decoration: none;
+  font-weight: 500;
+}
+nav a.active { text-decoration: underline; }
+
+.hero {
+  text-align: center;
+  padding: 4em 2em;
+  background: #e7f8f2;
+}
+.cta {
+  display: inline-block;
+  margin-top: 1em;
+  padding: 0.75em 1.5em;
+  background: #00b489;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+}
+.cta:hover { background: #009972; }
+
+.about { max-width: 800px; margin: 2em auto; padding: 0 1em; }
+
+.candidate-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2em;
+  padding: 2em;
+}
+.candidate-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  width: 250px;
+  text-align: center;
+  padding: 1em;
+}
+.candidate-card img { width: 100%; border-radius: 8px; }
+.candidate-card .btn {
+  display: inline-block;
+  margin-top: 1em;
+  padding: 0.5em 1em;
+  background: #0084b4;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+}
+.candidate-card .btn:hover { background: #006c94; }
+
+.profile { max-width: 700px; margin: 2em auto; text-align: center; }
+.profile img { border-radius: 50%; width: 200px; }
+
+.form-page { max-width: 600px; margin: 2em auto; padding: 1em; }
+form label { display: block; margin-bottom: 1em; }
+input, textarea {
+  width: 100%;
+  padding: 0.5em;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+button {
+  background: #0084b4;
+  color: #fff;
+  border: none;
+  padding: 0.75em 1.5em;
+  border-radius: 5px;
+  cursor: not-allowed;
+}
+
+footer {
+  text-align: center;
+  padding: 1.5em;
+  background: #003c56;
+  color: #fff;
+  margin-top: 2em;
+}
+6. script.js
+javascript
+Copy code
+// Placeholder for interactivity (future search, filters, etc.)
+console.log("KnowYourVote MVP loaded.");
